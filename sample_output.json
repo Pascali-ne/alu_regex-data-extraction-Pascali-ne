@@ -1,0 +1,33 @@
+{
+    "emails": [
+        "john.doe@example.com",
+        "jane_doe@company.co.uk"
+    ],
+    "urls": [
+        "https://subdomain.example.org/page?id=123"
+    ],
+    "phones": [
+        "(123) 456-7890",
+        "123.456.7890"
+    ],
+    "credit_cards": [
+        "**** **** **** 3456"
+    ],
+    "hashtags": [
+        "#RegexHackathon"
+    ],
+    "currency": [
+        "$1,234.56"
+    ],
+    "time": [
+        "14:30",
+        "2:30 PM"
+    ],
+    "html_tags": [
+        "<script>alert('hack')</script>"
+    ],
+    "rejected": [
+        "<script>alert('hack')</script>"
+    ]
+}
+

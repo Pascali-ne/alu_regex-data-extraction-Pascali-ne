@@ -1,0 +1,11 @@
+Hello team, please review the following:
+- Contact: john.doe@example.com
+- Backup email: jane_doe@company.co.uk
+- Website: https://subdomain.example.org/page?id=123
+- Phone: (123) 456-7890 or 123.456.7890
+- Credit card: 1234-5678-9012-3456
+- Hashtag: #RegexHackathon
+- Price: $1,234.56
+- Meeting time: 14:30 or 2:30 PM
+- Malicious attempt: <script>alert('hack')</script>
+- Random text: user@@example..com, http:/bad-url
